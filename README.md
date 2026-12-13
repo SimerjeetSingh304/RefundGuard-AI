@@ -4,7 +4,7 @@ An AI agent that handles customer refund requests end to end: it looks up the or
 
 - **Live app:** https://refundguard-ai-qwe.vercel.app/
 - **Demo video:** <<paste Google Drive link, "Anyone with the link – Viewer">>
-- **MCP endpoint:** `https://refundpilot-rho.vercel.app/api/mcp`
+- **MCP endpoint:** `https://refundguard-ai-qwe.vercel.app/api/mcp`
 
 > **Before testing, click "Reset demo".** Demo orders have fixed delivery dates and refunds are only allowed within 30 days of delivery. Reset clears old refunds and sets the dates of ORD-104 to ORD-107 to 3 days ago, so the approval flow always works.
 
