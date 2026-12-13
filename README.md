@@ -1,8 +1,8 @@
-# RefundPilot: E-commerce Refund Agent
+# RefundGuard AI: E-commerce Refund Agent
 
 An AI agent that handles customer refund requests end to end: it looks up the order, checks refund policy, and issues the refund only after a human approves it.
 
-- **Live app:** https://refundpilot-rho.vercel.app
+- **Live app:** https://refundguard-ai-qwe.vercel.app/
 - **Demo video:** <<paste Google Drive link, "Anyone with the link – Viewer">>
 - **MCP endpoint:** `https://refundpilot-rho.vercel.app/api/mcp`
 
