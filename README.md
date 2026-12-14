@@ -5,6 +5,7 @@ An AI agent that helps an e-commerce support team resolve refund requests. It lo
 - **Live demo:** https://refundguard-ai-qwe.vercel.app
 - **Demo video (face cam, 4:49):** https://drive.google.com/file/d/1e0Q8FzA8Rd367bkGTE0HlTfIk5Ddv_vB/view
 - **GitHub:** https://github.com/SimerjeetSingh304/RefundGuard-AI
+- **MCP endpoint:** `https://refundguard-ai-qwe.vercel.app/api/mcp`
 
 [Approval card and agent trace](https://claude.ai/chat/docs/approval.png)
 
